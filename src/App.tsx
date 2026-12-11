@@ -88,7 +88,7 @@ export default function App() {
       onLogout={handleLogout}
     >
       {currentTab === 'home' && <HomePage user={currentUser} onNavigate={setCurrentTab} />}
-      {currentTab === 'create' && <CreateDesignPage />}
+      {currentTab === 'create' && <CreateDesignPage user={currentUser} />}
       {currentTab === 'projects' && <ProjectsPage onNavigate={setCurrentTab} />}
       {currentTab === 'library' && <LibraryPage />}
       {currentTab === 'templates' && <TemplatesPage onNavigate={setCurrentTab} />}
